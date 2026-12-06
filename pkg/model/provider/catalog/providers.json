@@ -206,6 +206,15 @@
     ]
   },
   {
+    "name": "impact-relay",
+    "api_type": "openai",
+    "base_url": "https://api.impact-relay.com/v1",
+    "default_model": "deepseek-v4.1-flash-free",
+    "token_env_vars": [
+      "IMPACT_API_KEY"
+    ]
+  },
+  {
     "name": "baseten",
     "merge_consecutive_messages": true,
     "api_type": "openai",

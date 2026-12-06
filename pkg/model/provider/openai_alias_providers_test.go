@@ -157,6 +157,14 @@ var openAIAliasProviders = []openAIAliasProvider{
 		liveOptInEnvVar: "DOCKER_AGENT_RUN_UNCENSOREDLABS_LIVE_TEST",
 	},
 	{
+		provider:        "impact-relay",
+		envVar:          "IMPACT_API_KEY",
+		testKey:         "test-impact-relay-key",
+		model:           "deepseek-v4.1-flash-free",
+		greeting:        "Hello from Impact Relay",
+		liveOptInEnvVar: "DOCKER_AGENT_RUN_IMPACT_RELAY_LIVE_TEST",
+	},
+	{
 		provider: "deepseek",
 		envVar:   "DEEPSEEK_API_KEY",
 		testKey:  "sk-test-deepseek-key",

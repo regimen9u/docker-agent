@@ -215,6 +215,8 @@
       url: /providers/hopbase/
     - title: Hugging Face
       url: /providers/huggingface/
+    - title: Impact Relay
+      url: /providers/impact-relay/
     - title: Local Models
       url: /providers/local/
     - title: Lunaroute

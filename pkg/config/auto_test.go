@@ -164,6 +164,13 @@ func TestAvailableProviders_NoGateway(t *testing.T) {
 			expectedProvider: "uncensoredlabs",
 		},
 		{
+			name: "impact-relay api key present",
+			envVars: map[string]string{
+				"IMPACT_API_KEY": "test-key",
+			},
+			expectedProvider: "impact-relay",
+		},
+		{
 			name: "baseten api key present",
 			envVars: map[string]string{
 				"BASETEN_API_KEY": "test-key",
@@ -488,6 +495,15 @@ func TestAutoModelConfig(t *testing.T) {
 			},
 			expectedProvider:  "uncensoredlabs",
 			expectedModel:     "deepseek-v4.1-flash-fast",
+			expectedMaxTokens: 32000,
+		},
+		{
+			name: "impact-relay provider",
+			envVars: map[string]string{
+				"IMPACT_API_KEY": "test-key",
+			},
+			expectedProvider:  "impact-relay",
+			expectedModel:     "deepseek-v4.1-flash-free",
 			expectedMaxTokens: 32000,
 		},
 		{

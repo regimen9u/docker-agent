@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../agent-schema.json
+
+models:
+  impact_relay_model:
+    provider: impact-relay
+    model: deepseek-v4.1-flash-free
+
+agents:
+  root:
+    model: impact_relay_model
+    description: Assistant using Impact Relay
+    instruction: |
+      You are a helpful assistant.
+    toolsets:
+      - type: filesystem
+      - type: shell
+      - type: think
